@@ -1,0 +1,32 @@
+{
+    "version": "2-R261223",
+    "description": "Real-time electronic circuit simulator with microcontroller support (2.0 series, unstable)",
+    "homepage": "https://simulide.com/p/",
+    "license": "AGPL-3.0-or-later,GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://simulide.com/p/fls/SimulIDE_2-R261223_Win64.zip",
+            "hash": "3e3eacc72ac7ee36735aaabd59bf32bc37b1a285d24bbeb4faee758e6fbd3a53",
+            "extract_dir": "SimulIDE_2-R261223_Win64"
+        }
+    },
+    "bin": "simulide.exe",
+    "shortcuts": [
+        [
+            "simulide.exe",
+            "SimulIDE"
+        ]
+    ],
+    "checkver": {
+        "url": "https://simulide.com/p/download200/",
+        "regex": "SimulIDE_(2[\\w.-]*)_Win64\\.zip"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://simulide.com/p/fls/SimulIDE_$version_Win64.zip",
+                "extract_dir": "SimulIDE_$version_Win64"
+            }
+        }
+    }
+}
